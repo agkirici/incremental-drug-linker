@@ -1,0 +1,14 @@
+{
+  "abstracts": 1999,
+  "dictionary_entries": 36092,
+  "mentions": 689,
+  "abstracts_with_a_drug": 305,
+  "distinct_names_found": 155,
+  "ambiguous_mentions": 6,
+  "full_link_seconds": 0.93,
+  "update_entries": 210,
+  "update_relinked_abstracts": 14,
+  "update_seconds": 0.03,
+  "relinked_when_nothing_changed": 0,
+  "incremental_equals_full_rebuild": true
+}
