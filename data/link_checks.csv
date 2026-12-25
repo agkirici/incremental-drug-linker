@@ -1,0 +1,101 @@
+pmid,position,name,correct,judged_by
+35525797,274,choice,0,llm
+26105028,86,murine,0,llm
+37119386,187,glycine,1,llm
+28818060,108,okt3,1,llm
+38516892,127,rapamycin,1,llm
+36281689,142,amino acids,0,llm
+42296122,157,riboflavin,1,llm
+39351219,36,insulin,1,llm
+37119386,185,tyrosine,1,llm
+36047494,161,dasatinib,1,llm
+41521559,200,sensor,0,llm
+33262765,25,insulin,1,llm
+21499127,3,murine,0,llm
+43059867,29,thwart,0,llm
+31682074,153,etanercept,1,llm
+38019931,75,human interleukin 2,1,llm
+43065086,94,murine,0,llm
+25995466,113,propranolol,1,llm
+36047494,143,dasatinib,1,llm
+21909267,11,murine,0,llm
+41218919,136,glucose,1,llm
+24239865,180,tetanus toxoid,1,llm
+23222894,24,rapamycin,1,llm
+28874533,128,insulin,1,llm
+31695703,136,amino acids,0,llm
+40228054,87,oxygen,1,llm
+25995466,88,murine,0,llm
+29164800,194,interleukin 2,1,llm
+33262765,187,insulin,1,llm
+22961781,135,murine,0,llm
+34162836,15,tyrosine,1,llm
+42667175,34,murine,0,llm
+20875076,113,murine,0,llm
+37119386,129,amino acids,0,llm
+25501829,222,interferon gamma,1,llm
+29903913,6,integrin,0,llm
+26938946,108,murine,0,llm
+25095879,155,amino acids,0,llm
+41504346,60,trastuzumab,1,llm
+42344905,74,murine,0,llm
+37790414,180,bnt162b2,1,llm
+29559473,42,success,0,llm
+24273543,33,success,0,llm
+37674626,45,success,0,llm
+38575073,16,murine,0,llm
+22112546,106,murine,0,llm
+23834842,185,cyclosporine a,1,llm
+35312320,169,murine,0,llm
+41218919,138,insulin,1,llm
+30992377,187,interleukin 2,1,llm
+23481324,50,success,0,llm
+23825303,177,murine,0,llm
+20624956,72,murine,0,llm
+40666520,4,murine,0,llm
+20628878,10,murine,0,llm
+25501829,159,murine,0,llm
+38019931,22,success,0,llm
+41836298,164,51cr,1,llm
+24673376,42,biotin,1,llm
+40906332,258,cysteine,1,llm
+24681846,26,success,0,llm
+27249753,6,anti pd l1,1,llm
+28064157,220,murine,0,llm
+25424197,126,murine,0,llm
+33262765,104,insulin,1,llm
+36103953,178,tacrolimus,1,llm
+35618289,237,murine,0,llm
+25496493,114,folate,1,llm
+43013659,204,rapamycin,1,llm
+43065086,213,murine,0,llm
+25393309,155,insulin,1,llm
+29165988,61,success,0,llm
+27466285,58,oxygen,1,llm
+21326213,4,dynamin,0,llm
+28818060,133,okt3,1,llm
+29903913,130,integrin,0,llm
+40906332,118,penicillin,1,llm
+23962659,71,fish oil,1,llm
+26403368,255,nitrogen,1,llm
+22085019,135,interleukin 2,1,llm
+28265006,189,murine,0,llm
+27782175,0,angiotensin ii,1,llm
+38621815,324,murine,0,llm
+35173258,0,abacavir,1,llm
+34527002,4,insulin,1,llm
+20624956,90,interleukin 2,1,llm
+34837787,159,amino acids,0,llm
+41504346,95,trastuzumab,1,llm
+36747786,80,bnt162b2,1,llm
+28265006,252,regn2810,1,llm
+42935099,71,hyaluronic acid,1,llm
+28007431,3,murine,0,llm
+28756481,138,amino acids,0,llm
+27911371,180,murine,0,llm
+32019420,362,interferon gamma,1,llm
+36289450,56,murine,0,llm
+28099204,162,insulin,1,llm
+25095879,282,amino acids,0,llm
+38621815,191,murine,0,llm
+31695703,206,amino acids,0,llm
