@@ -36,4 +36,4 @@ Python 3.9 or newer, standard library only.
     python3 score.py      # the accuracy check (matches only if the downloaded data has not changed)
     python3 -m unittest
 
-Data: ChEMBL (CC BY-SA 3.0) and PubMed, not stored here. Built with an AI assistant.
+Data: ChEMBL (CC BY-SA 3.0) and PubMed, not stored here.
